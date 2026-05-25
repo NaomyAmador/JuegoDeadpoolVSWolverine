@@ -70,25 +70,26 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             }
             else
             {
-                //Eviatr números negativos
+                //Evitar números negativos
                 VidaWolverine -= DañoPelea;
-                if (VidaWolverine < 0) 
-                { 
-                    VidaWolverine = 0; 
+                if (VidaWolverine < 0)
+                {
+                    VidaWolverine = 0;
                 }
+            }
 
                 //Actualizar el Lbl de Vida de Wolverine (restándole el daño del ataque)
                 Lbl_VidaWolverine.Text = $"Vida Wolverine: {VidaWolverine}";
-            //Mostrar en el ListBox
-            ListBox_DatosBattle.Items.Add($"Vida de Wolverine: {VidaWolverine}");
-            ListBox_DatosBattle.Items.Add("");
+                //Mostrar en el ListBox
+                ListBox_DatosBattle.Items.Add($"Vida de Wolverine: {VidaWolverine}");
+                ListBox_DatosBattle.Items.Add("");
 
-            //Verificar quién ganó
-            DeterminarGanador();
+                //Verificar quién ganó
+                DeterminarGanador();
 
-            //Subir turnos (para cambiar de jugador más adelante)
-            Turno++;
-        }
+                //Subir turnos (para cambiar de jugador más adelante)
+                Turno++;
+            }
 
         private void Btn_FightWolverine_Click(object sender, EventArgs e)
         {
@@ -98,12 +99,23 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             int DañoPelea = Random.Next(10, 121);
             //Mostrar ataque en el ListBox
             ListBox_DatosBattle.Items.Add($"¡Wolverine ha atacado e hizo {DañoPelea} de daño!");
-            VidaDeadpool -= DañoPelea;
-            //Evitar números negativos
-            if (VidaDeadpool < 0)
+
+            //Probabilidad de esquivar ataques de Deadpool (un 25%)
+            int EsquivarAtaque = Random.Next(1, 101);
+            if (EsquivarAtaque <= 25)
             {
-                VidaDeadpool = 0;
+                ListBox_DatosBattle.Items.Add("Deadpool logró esquivar el ataque.");
             }
+            else
+            {
+                //Evitar números negativos
+                VidaDeadpool -= DañoPelea;
+                if (VidaDeadpool < 0)
+                {
+                    VidaDeadpool = 0;
+                }
+            }
+
             //Actualizar el Lbl de Vida de Deadpool (restándole el daño del ataque)
             Lbl_VidaDeadpool.Text = $"Vida Deadpool: {VidaDeadpool}";
             //Mostrar en el ListBox
