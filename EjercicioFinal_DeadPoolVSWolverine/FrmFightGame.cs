@@ -70,8 +70,18 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             }
             else
             {
-                //Evitar números negativos
+                //Quitarle vida
                 VidaWolverine -= DañoPelea;
+
+                //Regeneración del 2% cuando lo "marean" (debilitan)
+                int RegeneraciónPersonaje = DañoPelea * 2 / 100;
+                VidaWolverine += RegeneraciónPersonaje;
+                ListBox_DatosBattle.Items.Add($"¡Wolverine regeneró {RegeneraciónPersonaje} de vida!");
+                if (VidaWolverine > 1000)
+                {
+                    VidaWolverine = 1000;
+                }
+                //Evitar números negativos
                 if (VidaWolverine < 0)
                 {
                     VidaWolverine = 0;
