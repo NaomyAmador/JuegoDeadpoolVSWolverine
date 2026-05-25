@@ -211,6 +211,7 @@
             this.Btn_FightWolverine.TabIndex = 15;
             this.Btn_FightWolverine.Text = "¡Fight!";
             this.Btn_FightWolverine.UseVisualStyleBackColor = true;
+            this.Btn_FightWolverine.Click += new System.EventHandler(this.Btn_FightWolverine_Click);
             // 
             // ListBox_DatosBattle
             // 

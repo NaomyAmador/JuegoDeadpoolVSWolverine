@@ -39,7 +39,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
         {
             //Mostrar a quién le toca pelear 1ero (turno)
             ListBox_DatosBattle.Items.Add($"----- Turno {Turno}-----");
-            //Daño de Deadpool al azar.
+            //Daño de Deadpool al azar (haciendo un daño entre 10-100)
             int DañoPelea = Random.Next(10, 101);
             //Mostrar ataque en el ListBox
             ListBox_DatosBattle.Items.Add($"¡Deadpool ha atacado e hizo {DañoPelea} de daño!");
@@ -49,12 +49,36 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             {
                 VidaWolverine = 0;
             }
-            //Actualizar el Lbl de Vida de Wolverine (restandole el daño del ataque)
+            //Actualizar el Lbl de Vida de Wolverine (restándole el daño del ataque)
             Lbl_VidaWolverine.Text = $"Vida Wolverine: {VidaWolverine}";
             //Mostrar en el ListBox
             ListBox_DatosBattle.Items.Add($"Vida de Wolverine: {VidaWolverine}");
             ListBox_DatosBattle.Items.Add("");
             
+            //Subir turnos (para cambiar de jugador más adelante)
+            Turno++;
+        }
+
+        private void Btn_FightWolverine_Click(object sender, EventArgs e)
+        {
+            //Mostrar a quién le toca pelear después (2do turno)
+            ListBox_DatosBattle.Items.Add($"----- Turno {Turno}-----");
+            //Daño de Wolverine al azar (haciendo un daño entre 10-120)
+            int DañoPelea = Random.Next(10, 121);
+            //Mostrar ataque en el ListBox
+            ListBox_DatosBattle.Items.Add($"¡Wolverine ha atacado e hizo {DañoPelea} de daño!");
+            VidaDeadpool -= DañoPelea;
+            //Evitar números negativos
+            if (VidaDeadpool < 0)
+            {
+                VidaDeadpool = 0;
+            }
+            //Actualizar el Lbl de Vida de Deadpool (restándole el daño del ataque)
+            Lbl_VidaDeadpool.Text = $"Vida Deadpool: {VidaDeadpool}";
+            //Mostrar en el ListBox
+            ListBox_DatosBattle.Items.Add($"Vida de Deadpool: {VidaDeadpool}");
+            ListBox_DatosBattle.Items.Add("");
+
             //Subir turnos (para cambiar de jugador más adelante)
             Turno++;
         }
