@@ -194,12 +194,13 @@
             // Btn_FightDeadpool
             // 
             this.Btn_FightDeadpool.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Btn_FightDeadpool.Location = new System.Drawing.Point(43, 337);
+            this.Btn_FightDeadpool.Location = new System.Drawing.Point(40, 337);
             this.Btn_FightDeadpool.Name = "Btn_FightDeadpool";
             this.Btn_FightDeadpool.Size = new System.Drawing.Size(102, 34);
             this.Btn_FightDeadpool.TabIndex = 14;
             this.Btn_FightDeadpool.Text = "¡Fight!";
             this.Btn_FightDeadpool.UseVisualStyleBackColor = true;
+            this.Btn_FightDeadpool.Click += new System.EventHandler(this.Btn_FightDeadpool_Click);
             // 
             // Btn_FightWolverine
             // 
@@ -218,7 +219,7 @@
             this.ListBox_DatosBattle.ItemHeight = 17;
             this.ListBox_DatosBattle.Location = new System.Drawing.Point(469, 126);
             this.ListBox_DatosBattle.Name = "ListBox_DatosBattle";
-            this.ListBox_DatosBattle.Size = new System.Drawing.Size(251, 395);
+            this.ListBox_DatosBattle.Size = new System.Drawing.Size(297, 395);
             this.ListBox_DatosBattle.TabIndex = 16;
             // 
             // TítuloDecorativo_Turnos
@@ -235,7 +236,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(732, 532);
+            this.ClientSize = new System.Drawing.Size(778, 532);
             this.Controls.Add(this.TítuloDecorativo_Turnos);
             this.Controls.Add(this.ListBox_DatosBattle);
             this.Controls.Add(this.Btn_FightWolverine);
