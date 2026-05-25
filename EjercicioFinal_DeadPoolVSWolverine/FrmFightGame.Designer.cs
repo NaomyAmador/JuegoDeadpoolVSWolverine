@@ -144,21 +144,22 @@
             // 
             this.Lbl_VidaDeadpool.AutoSize = true;
             this.Lbl_VidaDeadpool.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Lbl_VidaDeadpool.Location = new System.Drawing.Point(12, 126);
+            this.Lbl_VidaDeadpool.Location = new System.Drawing.Point(16, 126);
             this.Lbl_VidaDeadpool.Name = "Lbl_VidaDeadpool";
-            this.Lbl_VidaDeadpool.Size = new System.Drawing.Size(39, 17);
+            this.Lbl_VidaDeadpool.Size = new System.Drawing.Size(144, 17);
             this.Lbl_VidaDeadpool.TabIndex = 9;
-            this.Lbl_VidaDeadpool.Text = "100%";
+            this.Lbl_VidaDeadpool.Text = "Vida Deadpool: 1000";
+            this.Lbl_VidaDeadpool.Click += new System.EventHandler(this.Lbl_VidaDeadpool_Click);
             // 
             // Lbl_VidaWolverine
             // 
             this.Lbl_VidaWolverine.AutoSize = true;
             this.Lbl_VidaWolverine.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Lbl_VidaWolverine.Location = new System.Drawing.Point(274, 126);
+            this.Lbl_VidaWolverine.Location = new System.Drawing.Point(281, 126);
             this.Lbl_VidaWolverine.Name = "Lbl_VidaWolverine";
-            this.Lbl_VidaWolverine.Size = new System.Drawing.Size(39, 17);
+            this.Lbl_VidaWolverine.Size = new System.Drawing.Size(144, 17);
             this.Lbl_VidaWolverine.TabIndex = 10;
-            this.Lbl_VidaWolverine.Text = "100%";
+            this.Lbl_VidaWolverine.Text = "Vida Deadpool: 1000";
             // 
             // TítuloDecorativo3
             // 
