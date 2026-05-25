@@ -61,14 +61,24 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             int DañoPelea = Random.Next(10, 101);
             //Mostrar ataque en el ListBox
             ListBox_DatosBattle.Items.Add($"¡Deadpool ha atacado e hizo {DañoPelea} de daño!");
-            VidaWolverine -= DañoPelea;
-            //Evitar números negativos
-            if (VidaWolverine < 0)
+
+            //Probabilidad de esquivar ataques de Wolverine (un 20%)
+            int EsquivarAtaque = Random.Next(1, 101);
+            if (EsquivarAtaque <= 20)
             {
-                VidaWolverine = 0;
+                ListBox_DatosBattle.Items.Add("Wolverine logró esquivar el ataque.");
             }
-            //Actualizar el Lbl de Vida de Wolverine (restándole el daño del ataque)
-            Lbl_VidaWolverine.Text = $"Vida Wolverine: {VidaWolverine}";
+            else
+            {
+                //Eviatr números negativos
+                VidaWolverine -= DañoPelea;
+                if (VidaWolverine < 0) 
+                { 
+                    VidaWolverine = 0; 
+                }
+
+                //Actualizar el Lbl de Vida de Wolverine (restándole el daño del ataque)
+                Lbl_VidaWolverine.Text = $"Vida Wolverine: {VidaWolverine}";
             //Mostrar en el ListBox
             ListBox_DatosBattle.Items.Add($"Vida de Wolverine: {VidaWolverine}");
             ListBox_DatosBattle.Items.Add("");
