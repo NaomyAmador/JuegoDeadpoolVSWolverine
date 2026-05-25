@@ -24,6 +24,24 @@ namespace EjercicioFinal_DeadPoolVSWolverine
         bool DeadpoolMareado = false;
         bool WolverineMareado = false;
 
+        private void DeterminarGanador()
+        {
+            //En caso de que Deadpool perdiera
+            if (VidaDeadpool <= 0)
+            {
+                ListBox_DatosBattle.Items.Add("¡¡Wolverine ha ganado la pelea!!");
+                Btn_FightDeadpool.Enabled = false;
+                Btn_FightWolverine.Enabled = false;
+            }
+            //Caso contrario (que Wolverine perdiera)
+            if (VidaWolverine <= 0)
+            {
+                ListBox_DatosBattle.Items.Add("¡¡Deadpool ha ganado la pelea!!");
+                Btn_FightDeadpool.Enabled = false;
+                Btn_FightWolverine.Enabled = false;
+            }
+        }
+
         public FrmFightGame()
         {
             InitializeComponent();
@@ -54,7 +72,10 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             //Mostrar en el ListBox
             ListBox_DatosBattle.Items.Add($"Vida de Wolverine: {VidaWolverine}");
             ListBox_DatosBattle.Items.Add("");
-            
+
+            //Verificar quién ganó
+            DeterminarGanador();
+
             //Subir turnos (para cambiar de jugador más adelante)
             Turno++;
         }
@@ -78,6 +99,9 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             //Mostrar en el ListBox
             ListBox_DatosBattle.Items.Add($"Vida de Deadpool: {VidaDeadpool}");
             ListBox_DatosBattle.Items.Add("");
+
+            //Verificar quién ganó (nuevamente)
+            DeterminarGanador();
 
             //Subir turnos (para cambiar de jugador más adelante)
             Turno++;
