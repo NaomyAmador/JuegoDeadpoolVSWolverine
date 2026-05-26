@@ -220,7 +220,7 @@
             this.ListBox_DatosBattle.ItemHeight = 17;
             this.ListBox_DatosBattle.Location = new System.Drawing.Point(469, 126);
             this.ListBox_DatosBattle.Name = "ListBox_DatosBattle";
-            this.ListBox_DatosBattle.Size = new System.Drawing.Size(297, 395);
+            this.ListBox_DatosBattle.Size = new System.Drawing.Size(328, 395);
             this.ListBox_DatosBattle.TabIndex = 16;
             // 
             // TítuloDecorativo_Turnos
@@ -237,7 +237,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(778, 532);
+            this.ClientSize = new System.Drawing.Size(809, 532);
             this.Controls.Add(this.TítuloDecorativo_Turnos);
             this.Controls.Add(this.ListBox_DatosBattle);
             this.Controls.Add(this.Btn_FightWolverine);
