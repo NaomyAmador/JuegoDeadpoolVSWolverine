@@ -136,6 +136,17 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 int RegeneraciónPersonaje = DañoPelea * 2 / 100;
                 VidaDeadpool += RegeneraciónPersonaje;
                 ListBox_DatosBattle.Items.Add($"¡Deadpool regeneró {RegeneraciónPersonaje} de vida!");
+
+                //Si recibió el daño máximo (que es 120)
+                if (DañoPelea == 120)
+                {
+                    DeadpoolMareado = true;
+                    int RegeneraciónMareo = DañoPelea * 5 / 100;
+                    VidaDeadpool += RegeneraciónMareo;
+                    ListBox_DatosBattle.Items.Add("¡Deadpool quedó mareado por el ataque!");
+                    ListBox_DatosBattle.Items.Add($"Deadpool regeneró {RegeneraciónMareo} de vida.");
+                }
+
                 if (VidaDeadpool > 1000)
                 {
                     VidaDeadpool = 1000;
