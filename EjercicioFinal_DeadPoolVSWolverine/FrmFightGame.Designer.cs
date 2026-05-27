@@ -131,9 +131,9 @@
             // TítuloDecorativo_Indicaciones
             // 
             this.TítuloDecorativo_Indicaciones.AutoSize = true;
-            this.TítuloDecorativo_Indicaciones.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TítuloDecorativo_Indicaciones.Font = new System.Drawing.Font("Century Gothic", 7.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.TítuloDecorativo_Indicaciones.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.TítuloDecorativo_Indicaciones.Location = new System.Drawing.Point(14, 107);
+            this.TítuloDecorativo_Indicaciones.Location = new System.Drawing.Point(4, 107);
             this.TítuloDecorativo_Indicaciones.Name = "TítuloDecorativo_Indicaciones";
             this.TítuloDecorativo_Indicaciones.Size = new System.Drawing.Size(486, 16);
             this.TítuloDecorativo_Indicaciones.TabIndex = 6;
@@ -285,7 +285,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.CornflowerBlue;
-            this.label1.Location = new System.Drawing.Point(698, 95);
+            this.label1.Location = new System.Drawing.Point(683, 95);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(140, 23);
             this.label1.TabIndex = 19;
@@ -311,17 +311,17 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(242, 69);
             this.label3.TabIndex = 21;
-            this.label3.Text = "  ( •_•)                  (•_• )\r\n     ( ง )ง                                ୧( ୧" +
-    " )\r\n   /︶\\                      /︶\\";
+            this.label3.Text = "  ( •_•)                  (•_• )\r\n    ( ง )ง                   ୧( ୧ )\r\n   /︶\\    " +
+    "                   /︶\\";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Cooper Black", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Font = new System.Drawing.Font("Cooper Black", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.RoyalBlue;
-            this.label4.Location = new System.Drawing.Point(22, 400);
+            this.label4.Location = new System.Drawing.Point(44, 403);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(478, 26);
+            this.label4.Size = new System.Drawing.Size(408, 23);
             this.label4.TabIndex = 22;
             this.label4.Text = "•············•✰ ¿?Por quién apuestas ✰•············•";
             // 
@@ -352,7 +352,7 @@
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label7.Location = new System.Drawing.Point(49, 471);
+            this.label7.Location = new System.Drawing.Point(41, 471);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(71, 23);
             this.label7.TabIndex = 25;
@@ -363,7 +363,7 @@
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label8.Location = new System.Drawing.Point(405, 471);
+            this.label8.Location = new System.Drawing.Point(411, 471);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(81, 23);
             this.label8.TabIndex = 26;
@@ -372,11 +372,11 @@
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Century Gothic", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label9.ForeColor = System.Drawing.Color.Blue;
-            this.label9.Location = new System.Drawing.Point(221, 458);
+            this.label9.Location = new System.Drawing.Point(224, 459);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(90, 27);
+            this.label9.Size = new System.Drawing.Size(62, 17);
             this.label9.TabIndex = 27;
             this.label9.Text = "💥⚔︎💥";
             // 
