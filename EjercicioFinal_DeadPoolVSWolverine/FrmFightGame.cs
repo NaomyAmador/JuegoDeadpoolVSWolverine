@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Threading;
 
 namespace EjercicioFinal_DeadPoolVSWolverine
 {
@@ -61,6 +62,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 ListBox_DatosBattle.Items.Add($"Deadpool quedó mareado y perdió el turno.");
                 ListBox_DatosBattle.Items.Add("");
                 DeadpoolMareado = false;
+                //Pausa de 1 segundo
+                Thread.Sleep(1000);
                 Turno++;
                 return; //Para que no siga ejecutando un ataque.
             }
@@ -117,7 +120,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
 
                 //Verificar quién ganó
                 DeterminarGanador();
-
+                //Pausa de 1 segundo
+                Thread.Sleep(1000);
                 //Subir turnos (para cambiar de jugador más adelante)
                 Turno++;
             }
@@ -130,6 +134,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 ListBox_DatosBattle.Items.Add($"Wolverine quedó mareado y perdió el turno.");
                 ListBox_DatosBattle.Items.Add("");
                 WolverineMareado = false;
+                //Pausa de 1 segundo
+                Thread.Sleep(1000);
                 Turno++;
                 return;
             }
@@ -186,7 +192,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
 
             //Verificar quién ganó (nuevamente)
             DeterminarGanador();
-
+            //Pausa de 1 segundo
+            Thread.Sleep(1000);
             //Subir turnos (para cambiar de jugador más adelante)
             Turno++;
         }
