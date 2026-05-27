@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.PicBox_Deadpool = new System.Windows.Forms.PictureBox();
             this.PicBox_Wolverine = new System.Windows.Forms.PictureBox();
             this.TítuloDecorativo1 = new System.Windows.Forms.Label();
@@ -46,6 +47,7 @@
             this.Btn_FightWolverine = new System.Windows.Forms.Button();
             this.ListBox_DatosBattle = new System.Windows.Forms.ListBox();
             this.TítuloDecorativo_Turnos = new System.Windows.Forms.Label();
+            this.timerTurnos = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.PicBox_Deadpool)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.PicBox_Wolverine)).BeginInit();
             this.SuspendLayout();
@@ -114,7 +116,7 @@
             this.TítuloDecorativo_Indicaciones.Font = new System.Drawing.Font("Century Gothic", 7.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.TítuloDecorativo_Indicaciones.Location = new System.Drawing.Point(9, 94);
             this.TítuloDecorativo_Indicaciones.Name = "TítuloDecorativo_Indicaciones";
-            this.TítuloDecorativo_Indicaciones.Size = new System.Drawing.Size(206, 17);
+            this.TítuloDecorativo_Indicaciones.Size = new System.Drawing.Size(190, 17);
             this.TítuloDecorativo_Indicaciones.TabIndex = 6;
             this.TítuloDecorativo_Indicaciones.Text = "Indicaciones rápidas del juego";
             // 
@@ -233,6 +235,11 @@
             this.TítuloDecorativo_Turnos.TabIndex = 17;
             this.TítuloDecorativo_Turnos.Text = "Turnos";
             // 
+            // timerTurnos
+            // 
+            this.timerTurnos.Interval = 1000;
+            this.timerTurnos.Tick += new System.EventHandler(this.timerTurnos_Tick);
+            // 
             // FrmFightGame
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -287,5 +294,6 @@
         private System.Windows.Forms.Button Btn_FightWolverine;
         private System.Windows.Forms.ListBox ListBox_DatosBattle;
         private System.Windows.Forms.Label TítuloDecorativo_Turnos;
+        private System.Windows.Forms.Timer timerTurnos;
     }
 }

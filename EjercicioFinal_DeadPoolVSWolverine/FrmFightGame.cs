@@ -63,7 +63,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 ListBox_DatosBattle.Items.Add("");
                 DeadpoolMareado = false;
                 //Pausa de 1 segundo
-                Thread.Sleep(1000);
+                timerTurnos.Start();
                 Turno++;
                 return; //Para que no siga ejecutando un ataque.
             }
@@ -135,7 +135,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 ListBox_DatosBattle.Items.Add("");
                 WolverineMareado = false;
                 //Pausa de 1 segundo
-                Thread.Sleep(1000);
+                timerTurnos.Start();
                 Turno++;
                 return;
             }
@@ -196,6 +196,11 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             Thread.Sleep(1000);
             //Subir turnos (para cambiar de jugador más adelante)
             Turno++;
+        }
+
+        private void timerTurnos_Tick(object sender, EventArgs e)
+        {
+            timerTurnos.Stop();
         }
     }
 }
