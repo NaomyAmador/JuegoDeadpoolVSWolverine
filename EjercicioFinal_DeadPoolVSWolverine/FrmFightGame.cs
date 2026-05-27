@@ -55,6 +55,16 @@ namespace EjercicioFinal_DeadPoolVSWolverine
 
         private void Btn_FightDeadpool_Click(object sender, EventArgs e)
         {
+            if (DeadpoolMareado)
+            {
+                ListBox_DatosBattle.Items.Add($"----- Turno {Turno} -----");
+                ListBox_DatosBattle.Items.Add($"Deadpool quedó mareado y perdió el turno.");
+                ListBox_DatosBattle.Items.Add("");
+                DeadpoolMareado = false;
+                Turno++;
+                return; //Para que no siga ejecutando un ataque.
+            }
+
             //Mostrar a quién le toca pelear 1ero (turno)
             ListBox_DatosBattle.Items.Add($"----- Turno {Turno}-----");
             //Daño de Deadpool al azar (haciendo un daño entre 10-100)
@@ -114,6 +124,16 @@ namespace EjercicioFinal_DeadPoolVSWolverine
 
         private void Btn_FightWolverine_Click(object sender, EventArgs e)
         {
+            if (WolverineMareado)
+            {
+                ListBox_DatosBattle.Items.Add($"----- Turno {Turno} -----");
+                ListBox_DatosBattle.Items.Add($"Wolverine quedó mareado y perdió el turno.");
+                ListBox_DatosBattle.Items.Add("");
+                WolverineMareado = false;
+                Turno++;
+                return;
+            }
+
             //Mostrar a quién le toca pelear después (2do turno)
             ListBox_DatosBattle.Items.Add($"----- Turno {Turno}-----");
             //Daño de Wolverine al azar (haciendo un daño entre 10-120)
