@@ -13,7 +13,6 @@ namespace EjercicioFinal_DeadPoolVSWolverine
         //Ataques y acciones de personajes (Aleatorio)
         Random Random = new Random();
         //Control de "Mareo" (debilitar al otro personaje)
-        //Ojo: si está "mareado" no puede atacar (true), de lo contrario sí podrá (false)
         bool DeadpoolMareado = false;
         bool WolverineMareado = false;
 
@@ -60,16 +59,13 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 //Pausa de 1 segundo
                 timerTurnos.Start();
                 Turno++;
-                //Actualizar Turnos
                 Lbl_TurnoPelea.Text = $"Turno: {Turno}";
-                return; //Para que no siga ejecutando un ataque.
+                return;
             }
 
-            //Mostrar a quién le toca pelear 1ero (turno)
             ListBox_DatosBattle.Items.Add($"----- Turno {Turno}-----");
             //Daño de Deadpool al azar (haciendo un daño entre 10-100)
             int DañoPelea = Random.Next(10, 101);
-            //Mostrar ataque en el ListBox
             ListBox_DatosBattle.Items.Add($"¡Deadpool ha atacado e hizo {DañoPelea} de daño!");
 
             //Probabilidad de esquivar ataques de Wolverine (un 20%)
@@ -109,9 +105,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 }
             }
 
-                //Actualizar el Lbl de Vida de Wolverine (restándole el daño del ataque)
                 Lbl_VidaWolverine.Text = $"Vida Wolverine: {VidaWolverine}";
-                //Mostrar en el ListBox
                 ListBox_DatosBattle.Items.Add($"Vida de Wolverine: {VidaWolverine}");
                 ListBox_DatosBattle.Items.Add("");
 
@@ -119,7 +113,6 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 DeterminarGanador();
                 //Pausa de 1 segundo
                 Thread.Sleep(1000);
-                //Actualizar Turnos
                 Lbl_TurnoPelea.Text = $"Turno: {Turno}";
         }
 
@@ -135,12 +128,10 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 //Pausa de 1 segundo
                 timerTurnos.Start();
                 Turno++;
-                //Actualizar Turnos
                 Lbl_TurnoPelea.Text = $"Turno: {Turno}";
                 return;
             }
 
-            //Mostrar a quién le toca pelear después (2do turno)
             ListBox_DatosBattle.Items.Add($"----- Turno {Turno}-----");
             //Daño de Wolverine al azar (haciendo un daño entre 10-120)
             int DañoPelea = Random.Next(10, 121);
@@ -184,9 +175,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 }
             }
 
-            //Actualizar el Lbl de Vida de Deadpool (restándole el daño del ataque)
             Lbl_VidaDeadpool.Text = $"Vida Deadpool: {VidaDeadpool}";
-            //Mostrar en el ListBox
             ListBox_DatosBattle.Items.Add($"Vida de Deadpool: {VidaDeadpool}");
             ListBox_DatosBattle.Items.Add("");
 
@@ -194,7 +183,6 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             DeterminarGanador();
             //Pausa de 1 segundo
             Thread.Sleep(1000);
-            //Actualizar Turnos
             Lbl_TurnoPelea.Text = $"Turno: {Turno}";
         }
 
