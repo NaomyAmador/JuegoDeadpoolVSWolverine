@@ -1,13 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
 using System.Threading;
+using System.Windows.Forms;
 
 namespace EjercicioFinal_DeadPoolVSWolverine
 {
@@ -16,8 +9,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
         //Variables a usar a lo largo del Programa
         int VidaDeadpool = 1000;
         int VidaWolverine = 1000;
-        //Variable para manejar turnos
-        int Turno = 1;
+        int Turno = 0;
         //Ataques y acciones de personajes (Aleatorio)
         Random Random = new Random();
         //Control de "Mareo" (debilitar al otro personaje)
@@ -46,6 +38,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
         public FrmFightGame()
         {
             InitializeComponent();
+            //Variable para manejar turnos
+            Lbl_TurnoPelea.Text = $"Turno: {Turno}";
         }
 
         private void Lbl_VidaDeadpool_Click(object sender, EventArgs e)
@@ -56,6 +50,7 @@ namespace EjercicioFinal_DeadPoolVSWolverine
 
         private void Btn_FightDeadpool_Click(object sender, EventArgs e)
         {
+            Turno++; 
             if (DeadpoolMareado)
             {
                 ListBox_DatosBattle.Items.Add($"----- Turno {Turno} -----");
@@ -65,6 +60,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 //Pausa de 1 segundo
                 timerTurnos.Start();
                 Turno++;
+                //Actualizar Turnos
+                Lbl_TurnoPelea.Text = $"Turno: {Turno}";
                 return; //Para que no siga ejecutando un ataque.
             }
 
@@ -122,12 +119,13 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 DeterminarGanador();
                 //Pausa de 1 segundo
                 Thread.Sleep(1000);
-                //Subir turnos (para cambiar de jugador más adelante)
-                Turno++;
-            }
+                //Actualizar Turnos
+                Lbl_TurnoPelea.Text = $"Turno: {Turno}";
+        }
 
         private void Btn_FightWolverine_Click(object sender, EventArgs e)
         {
+            Turno++;
             if (WolverineMareado)
             {
                 ListBox_DatosBattle.Items.Add($"----- Turno {Turno} -----");
@@ -137,6 +135,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
                 //Pausa de 1 segundo
                 timerTurnos.Start();
                 Turno++;
+                //Actualizar Turnos
+                Lbl_TurnoPelea.Text = $"Turno: {Turno}";
                 return;
             }
 
@@ -194,8 +194,8 @@ namespace EjercicioFinal_DeadPoolVSWolverine
             DeterminarGanador();
             //Pausa de 1 segundo
             Thread.Sleep(1000);
-            //Subir turnos (para cambiar de jugador más adelante)
-            Turno++;
+            //Actualizar Turnos
+            Lbl_TurnoPelea.Text = $"Turno: {Turno}";
         }
 
         private void timerTurnos_Tick(object sender, EventArgs e)

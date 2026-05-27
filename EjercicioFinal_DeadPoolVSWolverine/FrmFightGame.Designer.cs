@@ -46,8 +46,9 @@
             this.Btn_FightDeadpool = new System.Windows.Forms.Button();
             this.Btn_FightWolverine = new System.Windows.Forms.Button();
             this.ListBox_DatosBattle = new System.Windows.Forms.ListBox();
-            this.TítuloDecorativo_Turnos = new System.Windows.Forms.Label();
+            this.Lbl_Turnos = new System.Windows.Forms.Label();
             this.timerTurnos = new System.Windows.Forms.Timer(this.components);
+            this.Lbl_TurnoPelea = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.PicBox_Deadpool)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.PicBox_Wolverine)).BeginInit();
             this.SuspendLayout();
@@ -225,27 +226,37 @@
             this.ListBox_DatosBattle.Size = new System.Drawing.Size(328, 395);
             this.ListBox_DatosBattle.TabIndex = 16;
             // 
-            // TítuloDecorativo_Turnos
+            // Lbl_Turnos
             // 
-            this.TítuloDecorativo_Turnos.AutoSize = true;
-            this.TítuloDecorativo_Turnos.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TítuloDecorativo_Turnos.Location = new System.Drawing.Point(466, 101);
-            this.TítuloDecorativo_Turnos.Name = "TítuloDecorativo_Turnos";
-            this.TítuloDecorativo_Turnos.Size = new System.Drawing.Size(47, 17);
-            this.TítuloDecorativo_Turnos.TabIndex = 17;
-            this.TítuloDecorativo_Turnos.Text = "Turnos";
+            this.Lbl_Turnos.AutoSize = true;
+            this.Lbl_Turnos.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_Turnos.Location = new System.Drawing.Point(466, 101);
+            this.Lbl_Turnos.Name = "Lbl_Turnos";
+            this.Lbl_Turnos.Size = new System.Drawing.Size(0, 17);
+            this.Lbl_Turnos.TabIndex = 17;
             // 
             // timerTurnos
             // 
             this.timerTurnos.Interval = 1000;
             this.timerTurnos.Tick += new System.EventHandler(this.timerTurnos_Tick);
             // 
+            // Lbl_TurnoPelea
+            // 
+            this.Lbl_TurnoPelea.AutoSize = true;
+            this.Lbl_TurnoPelea.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_TurnoPelea.Location = new System.Drawing.Point(466, 101);
+            this.Lbl_TurnoPelea.Name = "Lbl_TurnoPelea";
+            this.Lbl_TurnoPelea.Size = new System.Drawing.Size(129, 17);
+            this.Lbl_TurnoPelea.TabIndex = 18;
+            this.Lbl_TurnoPelea.Text = "Esperando pelea...";
+            // 
             // FrmFightGame
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(809, 532);
-            this.Controls.Add(this.TítuloDecorativo_Turnos);
+            this.Controls.Add(this.Lbl_TurnoPelea);
+            this.Controls.Add(this.Lbl_Turnos);
             this.Controls.Add(this.ListBox_DatosBattle);
             this.Controls.Add(this.Btn_FightWolverine);
             this.Controls.Add(this.Btn_FightDeadpool);
@@ -293,7 +304,8 @@
         private System.Windows.Forms.Button Btn_FightDeadpool;
         private System.Windows.Forms.Button Btn_FightWolverine;
         private System.Windows.Forms.ListBox ListBox_DatosBattle;
-        private System.Windows.Forms.Label TítuloDecorativo_Turnos;
+        private System.Windows.Forms.Label Lbl_Turnos;
         private System.Windows.Forms.Timer timerTurnos;
+        private System.Windows.Forms.Label Lbl_TurnoPelea;
     }
 }
